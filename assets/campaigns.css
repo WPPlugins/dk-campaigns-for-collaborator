@@ -1,0 +1,26 @@
+/* DK Campaigns for Collaborator: Campaigns screen. */
+.dknm-collab-campaigns .dknm-collab-summary{margin:12px 0 4px}
+.dknm-collab-campaigns .dknm-collab-summary strong{font-size:1.4rem;margin-right:4px}
+.dknm-collab-campaigns .wp-list-table .column-id{width:6.5em}
+.dknm-collab-campaigns .wp-list-table .column-status{width:10em}
+.dknm-collab-campaigns .wp-list-table .column-format{width:7em}
+.dknm-collab-campaigns .wp-list-table .column-price{width:7em}
+.dknm-collab-campaigns .wp-list-table .column-index{width:9em}
+.dknm-collab-campaigns .wp-list-table .column-created,.dknm-collab-campaigns .wp-list-table .column-updated{width:9em}
+.dknm-collab-campaigns .row-title.button-link{font-weight:600;text-align:left;font-size:14px;line-height:1.4}
+.dknm-collab-campaigns .row-actions .button-link{font-size:13px}
+.dknm-collab-campaigns .dknm-collab-muted{margin:2px 0 0}
+.dknm-collab-check .dashicons{font-size:16px;width:16px;height:16px;vertical-align:text-bottom}
+.dknm-collab-check.is-yes{color:#00701a}
+.dknm-collab-check.is-no{color:#646970}
+.dknm-collab-campaigns .dknm-collab-clear{margin-left:6px;line-height:30px}
+.dknm-collab-campaigns .dknm-collab-foot{margin:12px 0 0;color:#646970;font-size:12px}
+.dknm-collab-anchors{margin:0;padding:0;list-style:none}
+.dknm-collab-anchors a{word-break:break-all}
+@media screen and (max-width:782px){.dknm-collab-campaigns .wp-list-table .column-id,.dknm-collab-campaigns .wp-list-table .column-format{display:none}}
+
+/* 2.1.0 owner actions */
+.dknm-collab-confirm .dknm-collab-detail { max-width: 900px; margin-bottom: 16px; }
+.dknm-collab-confirm .form-table { max-width: 1000px; }
+.button.dknm-collab-danger, .button.dknm-collab-danger:hover, .button.dknm-collab-danger:focus { background: #b32d2e; border-color: #b32d2e; color: #fff; }
+.row-actions .dknm_collab_reject a { color: #b32d2e; }

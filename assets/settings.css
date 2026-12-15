@@ -1,0 +1,64 @@
+/*
+ * DK Campaigns for Collaborator: Settings screen.
+ * Loaded only on the plugin's Settings screen (admin_enqueue_scripts).
+ */
+
+.dknm-collab-key-wrap {
+	position: relative;
+	display: inline-block;
+}
+
+.dknm-collab-key-wrap input {
+	padding-right: 36px;
+}
+
+.dknm-collab-key-toggle {
+	position: absolute;
+	top: 50%;
+	right: 4px;
+	transform: translateY(-50%);
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: #50575e;
+	cursor: pointer;
+	border-radius: 3px;
+}
+
+.dknm-collab-key-toggle:hover,
+.dknm-collab-key-toggle:focus {
+	color: #2271b1;
+}
+
+.dknm-collab-key-toggle:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 0;
+}
+
+.dknm-collab-key-toggle .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+
+.dknm-collab-status-ok {
+	color: #00a32a;
+}
+
+.dknm-collab-status-error {
+	color: #d63638;
+}
+
+.dknm-collab-status-warn {
+	color: #996800;
+}
+
+.dknm-collab-resync-form {
+	margin-top: 8px;
+}
+
+.dknm-collab-sites {
+	margin: 0;
+}
